@@ -1,0 +1,51 @@
+name: Ошибка / Bug report
+description: Что произошло и как повторить / What happened and how to reproduce it
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Это публичный отчёт. Не прикладывай журналы, приватные ссылки, QR-коды, адреса устройств и данные аккаунта. Для конфиденциальных обращений см. SECURITY.md.
+        This report is public. Do not include logs, private links, QR codes, device addresses or account details. See SECURITY.md for sensitive issues.
+  - type: input
+    id: version
+    attributes:
+      label: Сборка MagicTube / Build
+      placeholder: "0.2.0-b354"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Модель устройства и версия Android / Device model and Android version
+    validations:
+      required: true
+  - type: dropdown
+    id: layout
+    attributes:
+      label: Интерфейс / Layout
+      options:
+        - ТВ / TV
+        - Телефон / Phone
+        - Другое / Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести / Steps to reproduce
+      description: Для эфира укажи время с часовым поясом, качество и был ли открыт чат. For live streams include time zone, quality and chat state.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Что произошло / Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что ожидалось / Expected result
+    validations:
+      required: true

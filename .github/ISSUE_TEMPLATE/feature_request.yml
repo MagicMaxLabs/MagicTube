@@ -1,0 +1,26 @@
+name: Предложение / Feature request
+description: Идея для Android или Android TV / Suggest an improvement
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Опиши свой сценарий без персональных данных и журналов.
+        Describe your use case without private information or logs.
+  - type: textarea
+    id: need
+    attributes:
+      label: Что хочешь сделать / What are you trying to do?
+      description: Укажи устройство и способ управления. Include your device type and controls.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Как бы это работало / How should it work?
+    validations:
+      required: true
+  - type: textarea
+    id: alternative
+    attributes:
+      label: Как решаешь задачу сейчас / Current workaround

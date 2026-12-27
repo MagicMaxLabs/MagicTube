@@ -1,0 +1,11 @@
+changelog:
+  categories:
+    - title: Возможности / Features
+      labels:
+        - enhancement
+    - title: Исправления / Fixes
+      labels:
+        - bug
+    - title: Прочие изменения / Other changes
+      labels:
+        - "*"

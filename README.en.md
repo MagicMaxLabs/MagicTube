@@ -6,11 +6,11 @@
 
 [![APK downloads on GitHub](https://magictube.magicmax.dev/site/downloads.svg)](https://github.com/MagicMaxLabs/MagicTube/releases)
 
-MagicTube is a free, independent YouTube client for videos, Shorts and live streams. The interface is designed for **Android TVs and TV boxes, Android car head units and smartphones**. Use a remote on your TV or touch controls on your car display or phone. Phones also support a mini player and background audio playback.
+MagicTube is a free, independent YouTube client for videos, Shorts, live streams and music. The interface is designed for **Android TVs and TV boxes, Android car head units and smartphones**. Use a remote on your TV or touch controls on your car display or phone. Phones also support a mini player and background audio playback.
 
 Once testing is complete, we’ll **make the entire MagicTube repository public** and release the app’s source code under the [MIT license](LICENSE).
 
-**First public release · 0.2.0 (b354)** · Android 8.0 or later · ARMv7, ARM64 and x86-64
+**MagicTube 0.2.0 (b359)** · Android 8.0 or later · ARMv7, ARM64 and x86-64
 
 <p align="center">
   <a href="docs/screenshots/tv-home.png"><img src="docs/screenshots/tv-home.png" width="74%" alt="TV home screen with focus on the first video"></a>
@@ -19,10 +19,11 @@ Once testing is complete, we’ll **make the entire MagicTube repository public*
 
 *Home on Android TV and a phone. Both screenshots use sample videos and artwork.*
 
-[Download the APK from GitHub Releases](https://github.com/MagicMaxLabs/MagicTube/releases) · [Verify the file](BUILDING.md#english) · [Release overview](docs/releases/b354.md#english)
+[Download the APK from GitHub Releases](https://github.com/MagicMaxLabs/MagicTube/releases) · [Verify the file](BUILDING.md#english) · [What’s new in b359](docs/releases/b359.md#english)
 
 ## Key features
 
+- **Music and videos.** Open **«Релизы» (Releases)** on an artist’s channel and play tracks directly from the album page. When YouTube links a song to its official video, you can switch between the two without losing your queue. Return to the catalog and playback continues in a compact mini player.
 - **Resume a playlist.** MagicTube remembers which video you were watching and where you stopped. Open the playlist and select **“Продолжить” (Resume)** to pick up at the same point in that video.
 - **[MagicTubeVPN](#magictubevpn).** Turn on the free built-in VPN without entering server details. Only MagicTube traffic goes through it.
 - **Yandex voice-over translation.** Enable voice-over translation directly in the player for supported videos.
@@ -74,7 +75,7 @@ You can connect directly to YouTube or turn on MagicTubeVPN on the device withou
 
 ## Install
 
-1. Open [Releases](https://github.com/MagicMaxLabs/MagicTube/releases) → **MagicTube 0.2.0 → Assets** and download `MagicTube-0.2.0-b354-public.apk`. The same file works on phones, TVs and TV boxes.
+1. Open [Releases](https://github.com/MagicMaxLabs/MagicTube/releases), select a release and download the APK under **Assets**. The same file works on phones, car head units, TVs and TV boxes.
 2. [Verify the SHA-256 checksum](BUILDING.md#english), open the APK and confirm installation in Android. You can transfer it to a TV on a USB drive.
 
 ### First launch

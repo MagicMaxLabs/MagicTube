@@ -1,4 +1,4 @@
-# Обработка данных в MagicTube 0.2.0-b354
+# Обработка данных в MagicTube 0.2.0-b359
 
 Оператор сервисов MagicTube — MagicMax Labs. По вопросам обработки и удаления данных напиши на [max@magicmax.dev](mailto:max@magicmax.dev).
 

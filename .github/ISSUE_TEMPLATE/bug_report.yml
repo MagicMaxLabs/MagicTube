@@ -11,7 +11,7 @@ body:
     id: version
     attributes:
       label: Сборка MagicTube / Build
-      placeholder: "0.2.0-b354"
+      placeholder: "0.2.0-b359"
     validations:
       required: true
   - type: input

@@ -25,6 +25,7 @@
 !/docs/releases/
 /docs/releases/*
 !/docs/releases/b354.md
+!/docs/releases/b359.md
 !/docs/screenshots/
 /docs/screenshots/*
 !/docs/screenshots/phone-feeds.png

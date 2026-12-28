@@ -1,20 +1,20 @@
 # Установка и проверка MagicTube
 
-## Готовая сборка 0.2.0-b354
+## Готовая сборка 0.2.0-b359
 
 Один APK подходит для Android и Android TV начиная с Android 8.0. В комплекте библиотеки для `arm64-v8a`, `armeabi-v7a` и `x86_64`. Для установки на ТВ перенеси файл с компьютера или телефона и открой его через файловый менеджер.
 
-Файл выпуска — `MagicTube-0.2.0-b354-public.apk`. Сверь SHA-256 с [SHA256SUMS](SHA256SUMS). Команды выполняются в каталоге со скачанным файлом.
+Скачай APK и файл `SHA256SUMS` из раздела **Assets** одного и того же [выпуска](https://github.com/MagicMaxLabs/MagicTube/releases). Сверь имя файла и SHA-256. Команды выполняются в каталоге со скачанными файлами. В примерах указано имя APK для b359.
 
 ### Windows PowerShell
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\MagicTube-0.2.0-b354-public.apk
+Get-FileHash -Algorithm SHA256 .\MagicTube-0.2.0-b359-public.apk
 ```
 
 ### Linux
 
-Сохрани рядом с APK файл [SHA256SUMS](SHA256SUMS) и выполни
+Проверка обоих файлов из одного выпуска
 
 ```sh
 sha256sum --check SHA256SUMS
@@ -23,7 +23,7 @@ sha256sum --check SHA256SUMS
 ### macOS
 
 ```sh
-shasum -a 256 MagicTube-0.2.0-b354-public.apk
+shasum -a 256 MagicTube-0.2.0-b359-public.apk
 ```
 
 Если сумма отличается, останови установку и заново получи файл из официального канала. Сравнение имеет смысл, когда ты доверяешь источнику контрольной суммы.
@@ -36,6 +36,6 @@ shasum -a 256 MagicTube-0.2.0-b354-public.apk
 
 ## English
 
-Use the signed APK listed above and compare its SHA-256 with [SHA256SUMS](SHA256SUMS) using the command for your platform. If the hash differs, stop and obtain the official file again. If Android reports a signature conflict, keep the installed app and check the origin of the update before proceeding. Uninstalling may remove local data.
+Download the APK and `SHA256SUMS` from **Assets** in the same [release](https://github.com/MagicMaxLabs/MagicTube/releases). Use the command for your platform above to verify the APK. If the hash differs, stop and obtain the official file again. If Android reports a signature conflict, keep the installed app and check the origin of the update before proceeding. Uninstalling may remove local data.
 
 Source builds are planned for a later release. The current documentation package does not contain the source or signing keys.
